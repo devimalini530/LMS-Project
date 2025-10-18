@@ -18,6 +18,7 @@ function AddMaterial() {
 
   useEffect(() => {
     const trainerId = localStorage.getItem("trainerId");
+    console.log("Trainer ID from localStorage:", trainerId); // Debug
     if (trainerId) {
       axios
         .get(`http://localhost:9700/api/trainers/${trainerId}`)
@@ -55,12 +56,17 @@ function AddMaterial() {
 
     try {
       const formData = new FormData();
-      // ✅ CORRECTED: These keys must match the Spring controller's @RequestParam names.
       formData.append("mtFile", form.materialTitle);
       formData.append("topic", form.topic);
       formData.append("trainerId", form.trainerId);
       formData.append("adminId", form.adminId);
-      formData.append("file", form.materialFile); // 'file' is the key your backend expects.
+      formData.append("file", form.materialFile);
+
+      // ✅ Debug: print FormData
+      console.log("=== FormData to send ===");
+      for (let pair of formData.entries()) {
+        console.log(pair[0], pair[1]);
+      }
 
       const response = await axios.post(
         "http://localhost:9700/Material/add",
