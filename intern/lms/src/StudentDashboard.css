@@ -1,0 +1,59 @@
+.student-dashboard-container {
+  display: flex;
+  height: 100vh;
+  font-family: Arial, sans-serif;
+}
+
+/* Sidebar */
+.sidebar {
+  width: 240px;
+  background-color: #f8f9fa;
+  padding: 20px;
+  border-right: 1.5px solid #ccc;
+}
+
+.sidebar-title {
+  font-size: 20px;
+  font-weight: bold;
+  color: #007bff;
+  margin-bottom: 30px;
+}
+
+.sidebar-buttons button {
+  display: block;
+  width: 100%;
+  padding: 10px 15px;
+  margin-bottom: 10px;
+  border-radius: 25px;
+  font-weight: 500;
+  font-size: 14px;
+  border: 2px solid #007bff;
+  background-color: white;
+  color: #007bff;
+  cursor: pointer;
+  text-align: center;
+  transition: 0.2s;
+}
+
+.sidebar-buttons button:hover {
+  background-color: yellow;
+}
+
+.sidebar .logout {
+  background-color: white;
+  color: red;
+  border: 2px solid red;
+}
+
+.sidebar .logout:hover {
+  background-color: white;
+  color: red;
+  border-color: red;
+}
+
+/* Main Content */
+.main-content {
+  flex: 1;
+  padding: 40px;
+  background-color: white;
+}

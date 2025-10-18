@@ -1,0 +1,112 @@
+/* CONTAINER */
+.add-batch-container {
+  max-width: 700px;
+  margin: 20px auto;
+  font-family: Arial, sans-serif;
+}
+h2 {
+  text-align: center;
+  color: #333;
+}
+/* FORM CARD */
+.add-batch-form-card {
+  background-color: #fff;
+  padding: 20px 30px;
+  border-radius: 10px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 20px;
+}
+.add-batch-form-card .form-group {
+  display: flex;
+  flex-direction: column;
+}
+.add-batch-form-card label {
+  font-weight: bold;
+  margin-bottom: 5px;
+}
+.add-batch-form-card input,
+.add-batch-form-card select {
+  padding: 8px;
+  border-radius: 5px;
+  border: 1px solid #ccc;
+  font-size: 14px;
+}
+.add-batch-form-card input[readonly] {
+  background-color: #e9ecef;
+}
+.add-batch-form-card .submit-btn {
+  grid-column: span 2;
+  display: block;
+  margin: 20px auto 0 auto;  
+  padding: 10px 20px;
+  background-color: #28a745; 
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  text-align: center;
+}
+.add-batch-form-card .submit-btn:hover {
+  background-color: #218838; 
+}
+/* TABLE CONTAINER */
+.batch-table-container {
+  background-color: #fff;
+  padding: 10px;
+  border-radius: 10px;
+  margin: 20px auto;
+  width: 100%;          
+  max-width: 1500px;   
+  overflow: hidden;     
+  box-sizing: border-box;
+}
+.batch-table-wrapper {
+  width: 100%;
+  display: block;
+}
+.batch-table-container table {
+  border-collapse: collapse;
+  width: 100%;
+  table-layout: fixed;     
+  font-size: 13px;
+  word-wrap: break-word;   
+  white-space: normal;
+}
+.batch-table-container th,
+.batch-table-container td {
+  border: 1px solid #ccc;
+  padding: 6px;
+  text-align: left;
+  word-break: break-word;
+}
+.batch-table-container th {
+  background-color: #0d6efd;
+  color: white;
+  position: sticky;
+  top: 0;
+  z-index: 1;
+  font-size: 13px;
+}
+.batch-table-container input {
+  width: 100%;
+  box-sizing: border-box;
+  padding: 5px;
+  border-radius: 5px;
+  border: 1px solid #ccc;
+  font-size: 12px;
+}
+.batch-table-container .submit-btn {
+  display: block;
+  margin: 15px auto 0;
+  padding: 10px 20px;
+  background-color: #198754;  
+  color: #fff;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+.batch-table-container .submit-btn:hover {
+  background-color: #157347;  
+}

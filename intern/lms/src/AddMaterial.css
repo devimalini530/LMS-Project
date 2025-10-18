@@ -1,0 +1,70 @@
+.trainer-form {
+  max-width: 400px;       
+  margin: 30px auto;      
+  padding: 20px;          
+  background: #fff;
+  border-radius: 10px;    
+  box-shadow: 0 3px 10px rgba(0, 0, 0, 0.1);
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+.form-header {
+  text-align: center;
+  margin-bottom: 15px;    
+}
+.form-header p {
+  font-size: 20px;       
+  font-weight: bold;
+  color: #007bff;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+.trainer-form input[type="text"],
+.trainer-form input[type="file"] {
+  width: 95%;
+  padding: 10px 12px;     
+  margin-bottom: 12px;    
+  border: 1px solid #ccc;
+  border-radius: 6px;    
+  font-size: 12px;        
+  outline: none;
+  transition: all 0.3s ease;
+}
+.trainer-form input[type="text"]:focus,
+.trainer-form input[type="file"]:focus {
+  border-color: #007bff;
+  box-shadow: 0 0 5px rgba(0, 123, 255, 0.3); 
+}
+.buttonrow {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 15px;       
+}
+.add-button {
+  background: #28a745;
+  color: white;
+  border: none;
+  padding: 8px 14px;      
+  border-radius: 5px;     
+  cursor: pointer;
+  font-size: 12px;        
+  transition: all 0.3s ease;
+}
+
+.add-button:hover {
+  background: #218838;
+  transform: scale(1.05);
+}
+.cancel-button {
+  background: #dc3545;
+  color: white;
+  border: none;
+  padding: 8px 14px;      
+  border-radius: 5px;     
+  cursor: pointer;
+  font-size: 12px;        
+  transition: all 0.3s ease;
+}
+.cancel-button:hover {
+  background: #c82333;
+  transform: scale(1.05);
+}

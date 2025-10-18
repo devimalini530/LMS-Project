@@ -1,0 +1,24 @@
+.view-reports-container {
+  width: 100%;
+  margin: 30px auto;
+  text-align: center;
+}
+.reports-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 20px;
+}
+.reports-table th,
+.reports-table td {
+  border: 1px solid #ddd;
+  padding: 10px;
+}
+
+.reports-table th {
+  background-color: #007bff;
+  color: white;
+}
+
+.reports-table tr:nth-child(even) {
+  background-color: #f9f9f9;
+}

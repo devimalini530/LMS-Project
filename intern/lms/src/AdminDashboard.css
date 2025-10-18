@@ -1,0 +1,68 @@
+/* Layout */
+.admin-dashboard {
+  display: flex;
+  height: 100vh;
+  font-family: sans-serif;
+  background-color: white;
+}
+
+/* Sidebar */
+.sidebar {
+  width: 240px;
+  background-color: #f8f9fa;
+  padding: 20px;
+  border-right: 1.5px solid #ccc;
+}
+
+.sidebar h2 {
+  font-size: 20px;
+  font-weight: bold;
+  color: #007bff;
+  margin-bottom: 30px;
+}
+p{
+  text-align: center;
+  color:#007bff;
+}
+
+.sidebar button {
+  display: block;
+  width: 100%;
+  padding: 10px 15px;
+  margin-bottom: 10px;
+  border-radius: 25px;
+  font-weight: 500;
+  font-size: 14px;
+  border: 2px solid #007bff;
+  background-color: white;
+  color: #007bff;
+  cursor: pointer;
+  text-align: center;
+}
+
+.sidebar button:hover {
+  background-color: none;
+}
+
+.sidebar .active {
+  background-color: none;
+  color: #007bff;
+}
+
+.sidebar .logout {
+  background-color: white;
+  color: red;
+  border: 2px solid #dc3545;
+}
+
+.sidebar .logout:hover {
+  background-color: #ffe6e6;
+}
+
+/* Main content */
+.main-content {
+  flex-grow: 1;
+  padding: 40px;
+}
+
+
